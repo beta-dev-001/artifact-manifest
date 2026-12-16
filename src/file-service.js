@@ -9,7 +9,7 @@ function manifestKey(root, file) {
   if (!relative || path.isAbsolute(relative) || relative.split(path.sep)[0] === '..') {
     throw new RangeError('artifact must be inside the export root');
   }
-  return relative;
+  return relative.split(path.sep).join('/');
 }
 
 function buildManifest(root, artifacts, options) {
