@@ -1,0 +1,9 @@
+{
+  "name": "artifact-manifest",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Build portable manifests for deployment artifacts",
+  "type": "commonjs",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
